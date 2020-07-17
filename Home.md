@@ -1,6 +1,11 @@
 本代码库为opencart官方release的可部署版本
 ### 代码库使用
+第一次使用
 * `git clone https://github.com/1commerce/opencart.git` 获得完整代码库
+* `git checkout <tag>` 获得特定版本
+
+更新版本
+* `git fetch` 
 * `git checkout <tag>` 获得特定版本
 
 _注意：用特定版本时，一定要用该版本最高版本号_
