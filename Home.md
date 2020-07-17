@@ -2,7 +2,11 @@
 ### 代码库使用
 * `git clone https://github.com/1commerce/opencart.git` 获得完整代码库
 * `git checkout <tag>` 获得特定版本
+
 _注意：用特定版本时，一定要用该版本最高版本号_
+
+### NGINX配置注意
+root 要设为 `upload` 文件夹
 
 ### 代码库维护
 * 官方出新版本后，直接下载覆盖后commit，添加版本号为tag，如 `v3.0.3.3`
