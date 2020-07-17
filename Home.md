@@ -1,3 +1,10 @@
 本代码库为opencart官方release的可部署版本
+### 代码库使用
+* `git clone https://github.com/1commerce/opencart.git` 获得完整代码库
+* `git checkout <tag>` 获得特定版本
+_注意：用特定版本时，一定要用该版本最高版本号_
+
+### 代码库维护
 * 官方出新版本后，直接下载覆盖后commit，添加版本号为tag，如 `v3.0.3.3`
 * 如官方版本有bug，修复提交后，增加tag，名称为版本号加a、b、c，如 `v3.0.3.3b`。提交的comment需说明修改的bug
+* 不要添加任何新功能，新功能通过vqmod实现
